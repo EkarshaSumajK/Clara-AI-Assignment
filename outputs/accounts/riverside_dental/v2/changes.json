@@ -1,0 +1,25 @@
+{
+  "account_id": "riverside_dental",
+  "source": "onboarding_call",
+  "processed_at": "2026-03-05T04:44:13.909Z",
+  "changes": [
+    {
+      "field": "company_name",
+      "old_value": "Riverside Family Dental",
+      "new_value": "Riverside",
+      "source": "onboarding_call"
+    },
+    {
+      "field": "business_hours",
+      "old_value": "Tuesday through Saturday 8am to 4pm",
+      "new_value": "Tue-Sat 8-4",
+      "source": "onboarding_call"
+    },
+    {
+      "field": "office_address",
+      "old_value": "789 Oak Avenue, Building B",
+      "new_value": "2 hours. We have a rotation. 789 Oak Avenue, Building B is correct",
+      "source": "onboarding_call"
+    }
+  ]
+}

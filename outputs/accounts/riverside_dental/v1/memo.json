@@ -1,0 +1,24 @@
+{
+  "account_id": "riverside_dental",
+  "version": "v1",
+  "company_name": "Riverside Family Dental",
+  "business_hours": "Tuesday through Saturday 8am to 4pm",
+  "office_address": "789 Oak Avenue, Building B",
+  "services_supported": [
+    "Dental",
+    "dental"
+  ],
+  "emergency_definition": null,
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:00.992Z",
+  "source": "demo_call"
+}

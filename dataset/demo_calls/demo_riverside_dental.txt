@@ -1,0 +1,9 @@
+[Demo Call - Riverside Dental]
+
+Staff: Riverside Dental, good morning.
+Patient: Hi, I'd like to schedule a cleaning.
+Staff: We're Riverside Family Dental. We offer cleanings, fillings, crowns, and emergency dental care. Our hours are Tuesday through Saturday 8am to 4pm. We're closed Sunday and Monday.
+Patient: What counts as a dental emergency?
+Staff: We consider emergencies to be severe pain, trauma, or a lost filling or crown. For those we have same-day emergency slots. During business hours we'd transfer you to our front desk to book. After hours, if it's an emergency, we collect your info and the on-call dentist will call you back. For non-urgent after-hours calls we take a message.
+Patient: Where are you located?
+Staff: 789 Oak Avenue, Building B. Anything else?

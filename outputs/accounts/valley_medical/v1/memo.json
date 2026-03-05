@@ -1,0 +1,24 @@
+{
+  "account_id": "valley_medical",
+  "version": "v1",
+  "company_name": "Valley Medical Clinic",
+  "business_hours": "Mon-Thu 7am-7pm, Friday 7am-5pm Mountain time",
+  "office_address": "555 Health Center Drive",
+  "services_supported": [
+    "Medical",
+    "medical"
+  ],
+  "emergency_definition": null,
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:00.992Z",
+  "source": "demo_call"
+}

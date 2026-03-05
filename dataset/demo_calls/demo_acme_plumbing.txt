@@ -1,0 +1,11 @@
+[Demo Call Transcript - Acme Plumbing Services]
+
+Agent: Thank you for calling. How can I help you today?
+Client: Hi, I'm interested in learning about your plumbing services.
+Agent: Great! We're Acme Plumbing Services. We've been serving the metro area for 15 years. Our business hours are Monday through Friday, 8am to 5pm Central. We're closed on weekends.
+Client: What about emergencies?
+Agent: For emergencies we consider anything that's a water leak, no heat in winter, or sewer backup. Those need immediate attention. We have an on-call line for after hours. If you call outside business hours and it's an emergency, we'll collect your name, phone, and address and try to transfer you to our on-call technician. If the transfer doesn't go through, we'll take your info and someone will call you back within an hour.
+Client: And for regular appointments?
+Agent: During business hours we can transfer you to scheduling. For non-emergencies after hours, we take a message and someone will follow up the next business day. Our office is at 123 Main Street, Suite 100.
+Client: Thanks!
+Agent: You're welcome. Is there anything else?

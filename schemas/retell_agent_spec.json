@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://zen.automation/schemas/retell_agent_spec.json",
+  "title": "Retell Agent Spec",
+  "description": "AI voice agent configuration for Retell",
+  "type": "object",
+  "required": ["agent_name", "version", "system_prompt"],
+  "properties": {
+    "agent_name": {
+      "type": "string",
+      "description": "Display name for the agent"
+    },
+    "voice_style": {
+      "type": "object",
+      "properties": {
+        "tone": { "type": "string", "default": "professional" },
+        "pace": { "type": "string", "default": "moderate" },
+        "personality": { "type": "string" }
+      }
+    },
+    "system_prompt": {
+      "type": "string",
+      "description": "Full system prompt for the voice agent"
+    },
+    "variables": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "description": "Runtime variables (business_hours, emergency_number, etc.)"
+    },
+    "call_transfer_protocol": {
+      "type": "string",
+      "description": "Instructions for transferring calls"
+    },
+    "transfer_fail_protocol": {
+      "type": "string",
+      "description": "Fallback when transfer fails"
+    },
+    "version": {
+      "type": "string",
+      "enum": ["v1", "v2"],
+      "description": "Agent version"
+    },
+    "account_id": {
+      "type": "string",
+      "description": "Associated account"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

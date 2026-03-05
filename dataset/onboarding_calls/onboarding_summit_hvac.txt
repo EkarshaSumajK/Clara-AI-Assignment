@@ -1,0 +1,11 @@
+[Onboarding - Summit HVAC]
+
+CS: Following up on the Summit HVAC demo. Need to lock in a few details.
+Client: Go ahead.
+CS: Business hours—you said Mon-Fri 7-6 Eastern, Sat 9-2. Any holidays we should know?
+Client: We're closed major holidays. Thanksgiving, Christmas, New Year's. I'll send a list.
+CS: For emergencies—over 90 or under 40. What about commercial clients?
+Client: Commercial gets the same treatment. If it's a restaurant with a walk-in down, that's emergency regardless of temp.
+CS: Good point. And the 30-minute callback guarantee?
+Client: Yes. If we can't transfer, we call back within 30 minutes. Our office is 456 Industrial Blvd. No integrations—we use a whiteboard and phones.
+CS: Got it. Thanks!

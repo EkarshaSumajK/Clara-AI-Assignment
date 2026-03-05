@@ -1,0 +1,24 @@
+{
+  "account_id": "acme_plumbing",
+  "version": "v2",
+  "company_name": "Acme Plumbing Services",
+  "business_hours": "Mon-Fri 8am-6pm CST",
+  "office_address": "123 Main Street, Suite 100",
+  "services_supported": [
+    "plumbing",
+    "Plumbing"
+  ],
+  "emergency_definition": "anything that's a water leak, no heat in winter, or sewer backup",
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:13.899Z",
+  "source": "onboarding_call"
+}

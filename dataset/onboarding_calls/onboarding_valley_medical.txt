@@ -1,0 +1,9 @@
+[Onboarding - Valley Medical]
+
+CS: Valley Medical Clinic onboarding.
+Client: Hi.
+CS: Hours Mon-Thu 7-7, Fri 7-5 Mountain. Any updates?
+Client: We added Saturday 8am-12pm for urgent care only. So Sat 8-12 for walk-in urgent.
+CS: For emergencies you direct to 911. And for urgent non-life-threatening?
+Client: Same-day slots. We also have a nurse advice line—if they're unsure we can route to that first. It's option 2. 555 Health Center Drive. We use Epic but the AI just takes messages—no Epic integration.
+CS: Got it. Thanks!

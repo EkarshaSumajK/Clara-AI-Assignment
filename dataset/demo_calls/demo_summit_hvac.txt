@@ -1,0 +1,11 @@
+[Demo Call - Summit HVAC]
+
+Rep: Summit HVAC, how can I help?
+Caller: I need info on your services.
+Rep: We're Summit Heating and Cooling. We do residential and commercial HVAC, installations, repairs, and maintenance. We're open Mon-Fri 7am-6pm Eastern. Saturday 9am-2pm.
+Caller: What if my AC dies at midnight?
+Rep: We define emergency as no cooling when it's over 90 degrees, or no heat when it's below 40. For those we have 24/7 emergency dispatch. You'd get transferred to our on-call team. If the line is busy we take your details and guarantee a callback within 30 minutes.
+Caller: And normal service?
+Rep: During office hours we route to our scheduling desk. After hours non-emergency we take the request and call back next business day. We're at 456 Industrial Blvd.
+Caller: Got it.
+Rep: Anything else I can help with?

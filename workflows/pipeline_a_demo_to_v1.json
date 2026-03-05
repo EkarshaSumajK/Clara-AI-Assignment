@@ -1,0 +1,99 @@
+{
+  "name": "Zen Pipeline A: Demo Call → Agent v1",
+  "nodes": [
+    {
+      "id": "trigger",
+      "name": "Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 240],
+      "parameters": {}
+    },
+    {
+      "id": "list_files",
+      "name": "File Ingestion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [220, 240],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const fs = require('fs');\nconst root = '/workspace';\nconst dir = root + '/dataset/demo_calls';\nlet files = [];\nif (fs.existsSync(dir)) {\n  files = fs.readdirSync(dir).filter(f => f.endsWith('.txt')).map(f => ({\n    json: { file: f, path: dir + '/' + f, account_id: f.replace(/^demo_|\\.txt$/gi, '').replace(/\\./g, '_') || 'account_1' }\n  }));\n}\nif (!files.length) files = [{ json: { file: 'demo_sample.txt', path: dir + '/demo_sample.txt', account_id: 'sample' } }];\nreturn files;"
+      }
+    },
+    {
+      "id": "extract",
+      "name": "Extraction Step",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [440, 240],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "language": "javaScript",
+        "jsCode": "const fs = require('fs');\nconst item = $input.item.json;\nconst t = (fs.readFileSync(item.path, 'utf8') || '').replace(/\\s+/g, ' ').replace(/\\[.*?\\]/g, ' ').trim();\nconst ef = (txt, p) => { const m = txt.match(new RegExp(p, 'is')); return m ? (m[1] || m[0]).trim() : null; };\nconst el = (txt, p) => { const r = []; const re = new RegExp(p, 'gi'); let m; while ((m = re.exec(txt))) { const g = (m[1] || m[0]).trim(); if (g && !r.includes(g)) r.push(g); } return r; };\nconst unk = [];\nconst cn = ef(t, \"we're\\\\s+([A-Za-z0-9\\\\s&'.-]+?)(?:\\\\.|,|\\\\s+We|\\\\s+Our)\") || ef(t, '([A-Z][a-z]+(?:\\\\s+[A-Z][a-z]+)*)\\\\s+(?:Plumbing|HVAC|Medical|Dental|Legal)');\nconst bh = ef(t, '(?:business\\\\s*)?hours?\\\\s+(?:are\\\\s+)?([^.]{10,80})') || ef(t, '(Mon(?:day)?[-–\\\\s]*Fri(?:day)?[^.]{5,60})');\nconst oa = ef(t, '(\\\\d+\\\\s+[A-Za-z0-9\\\\s,.-]+(?:Street|St|Ave|Avenue|Blvd|Road|Rd|Plaza|Drive)[^.]{0,60})');\nconst ed = ef(t, '(?:for\\\\s+)?emergencies?\\\\s+(?:we\\\\s+)?consider\\\\s+([^.]{15,150})');\nconst svc = el(t, '(plumbing|HVAC|electrical|medical|dental|legal|repair|maintenance)');\nif (!cn) unk.push('company_name'); if (!bh) unk.push('business_hours'); if (!ed) unk.push('emergency_definition');\nconst memo = { account_id: item.account_id, version: 'v1', company_name: cn, business_hours: bh, office_address: oa, services_supported: svc, emergency_definition: ed, emergency_routing_rules: [], non_emergency_routing_rules: [], call_transfer_rules: [], integration_constraints: [], after_hours_flow_summary: null, office_hours_flow_summary: null, questions_or_unknowns: unk, notes: [], extracted_at: new Date().toISOString(), source: 'demo_call' };\nreturn { json: { memo, account_id: item.account_id } };"
+      }
+    },
+    {
+      "id": "prompt",
+      "name": "Prompt Generation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [660, 240],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "language": "javaScript",
+        "jsCode": "const { memo, account_id } = $input.item.json;\nconst c = memo.company_name || '[Company Name]', h = memo.business_hours || '[Business Hours]', e = memo.emergency_definition || 'life-threatening situations';\nconst prompt = `You are the AI receptionist for ${c}. Business hours: ${h}. Emergency: ${e}.\\n\\nBUSINESS HOURS: Greet, ask purpose, collect name/phone, determine emergency vs non-emergency, route or transfer, if transfer fails apologize and assure follow-up, ask if anything else, close.\\n\\nAFTER HOURS: Greet, confirm emergency, if emergency collect name/phone/address and attempt transfer, if non-emergency take message for business hours follow-up. Never mention tools or functions to caller.`;\nreturn { json: { memo, account_id, prompt } };"
+      }
+    },
+    {
+      "id": "spec",
+      "name": "Agent Spec Generation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [880, 240],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "language": "javaScript",
+        "jsCode": "const { memo, account_id, prompt } = $input.item.json;\nconst spec = { agent_name: (memo.company_name || 'Company') + ' AI Receptionist', voice_style: { tone: 'professional', pace: 'moderate' }, system_prompt: prompt, variables: { company_name: memo.company_name || '', business_hours: memo.business_hours || '' }, call_transfer_protocol: 'Attempt transfer; if unavailable take message.', transfer_fail_protocol: 'Apologize and assure follow-up.', version: 'v1', account_id, generated_at: new Date().toISOString() };\nreturn { json: { memo, account_id, prompt, spec } };"
+      }
+    },
+    {
+      "id": "store",
+      "name": "Storage Step",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 240],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "language": "javaScript",
+        "jsCode": "const fs = require('fs');\nconst root = '/workspace';\nconst { memo, account_id, prompt, spec } = $input.item.json;\nconst dir = root + '/outputs/accounts/' + account_id + '/v1';\nfs.mkdirSync(dir, { recursive: true });\nfs.writeFileSync(dir + '/memo.json', JSON.stringify(memo, null, 2), 'utf8');\nfs.writeFileSync(dir + '/prompt.txt', prompt, 'utf8');\nfs.writeFileSync(dir + '/agent_spec.json', JSON.stringify(spec, null, 2), 'utf8');\nreturn { json: { account_id, status: 'v1_complete' } };"
+      }
+    },
+    {
+      "id": "tracker",
+      "name": "Versioning Step",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1320, 240],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "language": "javaScript",
+        "jsCode": "const fs = require('fs');\nconst root = '/workspace';\nconst accountId = $input.item.json.account_id;\nconst tp = root + '/outputs/task_tracker.json';\nlet tr = fs.existsSync(tp) ? JSON.parse(fs.readFileSync(tp, 'utf8')) : { accounts: {}, last_run: new Date().toISOString() };\ntr.accounts[accountId] = { ...(tr.accounts[accountId] || {}), v1: { completed: true, at: new Date().toISOString() } };\nfs.mkdirSync(root + '/outputs', { recursive: true });\nfs.writeFileSync(tp, JSON.stringify(tr, null, 2), 'utf8');\nreturn { json: { account_id: accountId, status: 'v1_complete' } };"
+      }
+    }
+  ],
+  "connections": {
+    "Trigger": { "main": [[{ "node": "File Ingestion", "type": "main", "index": 0 }]] },
+    "File Ingestion": { "main": [[{ "node": "Extraction Step", "type": "main", "index": 0 }]] },
+    "Extraction Step": { "main": [[{ "node": "Prompt Generation", "type": "main", "index": 0 }]] },
+    "Prompt Generation": { "main": [[{ "node": "Agent Spec Generation", "type": "main", "index": 0 }]] },
+    "Agent Spec Generation": { "main": [[{ "node": "Storage Step", "type": "main", "index": 0 }]] },
+    "Storage Step": { "main": [[{ "node": "Versioning Step", "type": "main", "index": 0 }]] }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all"
+  },
+  "active": false
+}

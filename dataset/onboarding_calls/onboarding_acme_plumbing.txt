@@ -1,0 +1,15 @@
+[Onboarding Call - Acme Plumbing - Follow-up]
+
+CS: Thanks for the demo. A few clarifications for the agent setup.
+Client: Sure.
+CS: You mentioned Mon-Fri 8-5 Central. Can we confirm the exact timezone?
+Client: Central Standard, yes. And we're actually 8am to 6pm on weekdays—we extended last year.
+CS: Got it. So Mon-Fri 8am-6pm CST. And the address?
+Client: 123 Main Street, Suite 100. That's correct. We're adding a second location at 200 Commerce Drive but that's not live yet.
+CS: For the emergency definition—you said water leak, no heat, sewer backup. Anything else?
+Client: Gas smell. If someone smells gas we want them transferred immediately to the emergency line.
+CS: Noted. And if transfer fails?
+Client: Same as before—take their info, assure them we'll call back within an hour. Our on-call guy checks messages every 30 minutes.
+CS: Perfect. One more—do you integrate with any CRM or scheduling system?
+Client: We use ServiceTitan but the AI doesn't need to connect to it. Just take the info and we'll enter it manually.
+CS: Understood. Thanks!

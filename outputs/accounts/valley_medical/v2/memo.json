@@ -1,0 +1,23 @@
+{
+  "account_id": "valley_medical",
+  "version": "v2",
+  "company_name": "Valley",
+  "business_hours": "Mon-Thu 7-7, Fri 7-5 Mountain",
+  "office_address": "555 Health Center Drive. We use Epic but the AI just takes messages—no Epic integration",
+  "services_supported": [
+    "Medical"
+  ],
+  "emergency_definition": null,
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:13.904Z",
+  "source": "onboarding_call"
+}

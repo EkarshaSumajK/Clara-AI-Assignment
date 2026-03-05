@@ -1,0 +1,55 @@
+{
+  "accounts": {
+    "acme_plumbing": {
+      "v1": {
+        "completed": true,
+        "at": "2026-03-05T04:44:01.018Z"
+      },
+      "v2": {
+        "completed": true,
+        "at": "2026-03-05T04:44:13.930Z"
+      }
+    },
+    "metro_legal": {
+      "v1": {
+        "completed": true,
+        "at": "2026-03-05T04:44:01.019Z"
+      },
+      "v2": {
+        "completed": true,
+        "at": "2026-03-05T04:44:13.931Z"
+      }
+    },
+    "riverside_dental": {
+      "v1": {
+        "completed": true,
+        "at": "2026-03-05T04:44:01.019Z"
+      },
+      "v2": {
+        "completed": true,
+        "at": "2026-03-05T04:44:13.931Z"
+      }
+    },
+    "summit_hvac": {
+      "v1": {
+        "completed": true,
+        "at": "2026-03-05T04:44:01.020Z"
+      },
+      "v2": {
+        "completed": true,
+        "at": "2026-03-05T04:44:13.932Z"
+      }
+    },
+    "valley_medical": {
+      "v1": {
+        "completed": true,
+        "at": "2026-03-05T04:44:01.020Z"
+      },
+      "v2": {
+        "completed": true,
+        "at": "2026-03-05T04:44:13.932Z"
+      }
+    }
+  },
+  "last_run": "2026-03-05T04:44:01.018Z"
+}

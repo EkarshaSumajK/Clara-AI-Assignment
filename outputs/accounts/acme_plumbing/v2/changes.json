@@ -1,0 +1,13 @@
+{
+  "account_id": "acme_plumbing",
+  "source": "onboarding_call",
+  "processed_at": "2026-03-05T04:44:13.908Z",
+  "changes": [
+    {
+      "field": "business_hours",
+      "old_value": "Monday through Friday, 8am to 5pm Central",
+      "new_value": "Mon-Fri 8am-6pm CST",
+      "source": "onboarding_call"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[Demo Call - Valley Medical Clinic]
+
+Operator: Valley Medical, how may I direct your call?
+Caller: I need to make an appointment.
+Operator: We're Valley Medical Clinic. We offer primary care, lab work, and referrals. Hours are Mon-Thu 7am-7pm, Friday 7am-5pm Mountain time. Closed weekends.
+Caller: What about urgent issues?
+Operator: For medical emergencies—chest pain, difficulty breathing, severe bleeding—we tell callers to dial 911. For urgent but non-life-threatening we have same-day slots. During business hours we transfer to the appointment line. After hours, we have a nurse line for advice. They'll triage and schedule a callback. Our address is 555 Health Center Drive.
+Caller: Thanks.
+Operator: Anything else?

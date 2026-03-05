@@ -1,0 +1,25 @@
+{
+  "account_id": "valley_medical",
+  "source": "onboarding_call",
+  "processed_at": "2026-03-05T04:44:13.909Z",
+  "changes": [
+    {
+      "field": "company_name",
+      "old_value": "Valley Medical Clinic",
+      "new_value": "Valley",
+      "source": "onboarding_call"
+    },
+    {
+      "field": "business_hours",
+      "old_value": "Mon-Thu 7am-7pm, Friday 7am-5pm Mountain time",
+      "new_value": "Mon-Thu 7-7, Fri 7-5 Mountain",
+      "source": "onboarding_call"
+    },
+    {
+      "field": "office_address",
+      "old_value": "555 Health Center Drive",
+      "new_value": "555 Health Center Drive. We use Epic but the AI just takes messages—no Epic integration",
+      "source": "onboarding_call"
+    }
+  ]
+}

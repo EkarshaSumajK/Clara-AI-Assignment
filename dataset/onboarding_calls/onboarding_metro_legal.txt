@@ -1,0 +1,9 @@
+[Onboarding - Metro Legal]
+
+CS: Metro Legal Group—finalizing the agent config.
+Client: Okay.
+CS: Hours Mon-Fri 9-5 Pacific. Any exceptions?
+Client: We have a partner who works Saturdays 10-2 for intake only. So Sat 10-2 for new client intake.
+CS: And the emergency definition—arrested or court deadline. What about custody emergencies?
+Client: Yes. If there's a custody pickup issue or restraining order we treat that as emergency. Same transfer protocol. 321 Downtown Plaza, 10th floor. We don't use any case management integration for the phone—manual entry.
+CS: Understood. Thanks!

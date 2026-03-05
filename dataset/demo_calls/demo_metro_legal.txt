@@ -1,0 +1,9 @@
+[Demo Call - Metro Legal Group]
+
+Receptionist: Metro Legal Group.
+Caller: I need to speak with an attorney.
+Receptionist: We're a general practice firm. We handle family law, estate planning, and business matters. Business hours are Monday to Friday 9am to 5pm Pacific. No weekends.
+Caller: Is there an emergency line?
+Receptionist: For legal emergencies—like you've been arrested or there's a court deadline today—we have an emergency number. We'd transfer you. If transfer fails we take your name and number and an attorney will call within two hours. For non-urgent matters after hours we take a message and return calls the next business day.
+Caller: Address?
+Receptionist: 321 Downtown Plaza, 10th floor. Anything else?

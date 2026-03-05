@@ -1,0 +1,23 @@
+{
+  "account_id": "summit_hvac",
+  "version": "v2",
+  "company_name": "closed major holidays",
+  "business_hours": "Mon-Fri 7-6 Eastern, Sat 9-2",
+  "office_address": "6 Eastern, Sat 9-2",
+  "services_supported": [
+    "HVAC"
+  ],
+  "emergency_definition": null,
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:13.903Z",
+  "source": "onboarding_call"
+}

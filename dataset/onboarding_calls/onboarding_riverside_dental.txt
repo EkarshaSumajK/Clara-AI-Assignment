@@ -1,0 +1,11 @@
+[Onboarding - Riverside Dental]
+
+CS: Riverside Dental onboarding. A few updates?
+Client: Sure.
+CS: Hours are Tue-Sat 8-4. Any changes?
+Client: We added Monday 9am-1pm for hygiene only. So Mon 9-1, Tue-Sat 8-4.
+CS: And emergencies—severe pain, trauma, lost filling or crown. Anything to add?
+Client: Abscess. Dental abscess we treat as emergency. Same-day slot.
+CS: Noted. For after-hours emergency—on-call dentist callback. How quickly?
+Client: Within 2 hours. We have a rotation. 789 Oak Avenue, Building B is correct. We use Dentrix but the AI doesn't need to touch it.
+CS: Perfect. Thanks!

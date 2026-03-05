@@ -1,0 +1,24 @@
+{
+  "account_id": "metro_legal",
+  "version": "v1",
+  "company_name": "a general practice firm",
+  "business_hours": "Monday to Friday 9am to 5pm Pacific",
+  "office_address": "321 Downtown Plaza, 10th floor",
+  "services_supported": [
+    "Legal",
+    "legal"
+  ],
+  "emergency_definition": null,
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": [],
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "emergency_definition"
+  ],
+  "notes": [],
+  "extracted_at": "2026-03-05T04:44:00.991Z",
+  "source": "demo_call"
+}

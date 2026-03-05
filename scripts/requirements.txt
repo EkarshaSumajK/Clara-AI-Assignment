@@ -1,0 +1,12 @@
+# Zen Automation Pipeline - Python Dependencies
+# Zero-cost, no paid APIs
+
+# Data validation and JSON
+pydantic>=2.0.0
+jsonschema>=4.0.0
+
+# Text processing
+regex>=2023.0.0
+
+# Optional: Local Whisper for transcription (install separately if needed)
+# openai-whisper  # Uncomment for local transcription
